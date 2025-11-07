@@ -1,0 +1,80 @@
+/* General Page Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  color: #1e293b;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+/* Container for the feature cards */
+.feature-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Individual feature card */
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
+  box-shadow: 0 4px 10px rgba(56, 189, 248, 0.3);
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+  appearance: none;
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  border: 2px solid #aaa;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative; /* important for ::after */
+  background-color: white;
+}
+
+/* Checked state */
+input[type="checkbox"]:checked {
+  background-color: #38bdf8;
+}
+
+input[type="checkbox"]:checked {
+  border: 3px solid #0284c7;
+}
+/* Checkmark */
+input[type="checkbox"]:checked::after {
+  content: "✓";
+  position: absolute;
+  top: 0;
+  left: 5px;
+  font-size: 18px;
+  color: white;
+  font-weight: bold;
+  line-height: 24px;
+}
